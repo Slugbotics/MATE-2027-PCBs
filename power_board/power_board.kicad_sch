@@ -2987,6 +2987,16 @@
 		)
 		(uuid "82f47feb-684e-4833-a95c-21516c4617f3")
 	)
+	(label "Current Sensor Vin"
+		(at 76.2 33.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "861c718f-8f85-46bc-82dc-853d254e1861")
+	)
 	(label "PHASE 1"
 		(at 262.89 31.75 0)
 		(effects
@@ -3240,6 +3250,85 @@
 			(project "power_board"
 				(path "/dbf7d051-853c-4077-a7c9-8bcac7b42847"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 76.2 35.56 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "11ecfa89-de80-48ef-9abe-d279f04282fe")
+		(property "Reference" "#PWR022"
+			(at 82.55 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 80.01 35.5599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 76.2 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5cb5005f-3297-46c7-ae70-4234e91576bf")
+		)
+		(instances
+			(project "power_board"
+				(path "/dbf7d051-853c-4077-a7c9-8bcac7b42847"
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
